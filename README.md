@@ -10,7 +10,7 @@
 
 ## Sobre mim
 
-Desenvolvedor Full-Stack em formação, focado em código limpo e eficiente.
+Desenvolvedor Full-Stack, focado em código limpo e eficiente.
 
 - Back-end com **Java** e **Spring Boot**, front-end com **React** e **Next.js**
 - Apps mobile com **Flutter** e **Kotlin**
